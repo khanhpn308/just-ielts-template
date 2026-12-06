@@ -1,0 +1,33 @@
+{
+  "module": "vocabulary",
+  "topic_id": "academic_language",
+  "concealed_during_practice": true,
+  "answer_keys": [
+    {
+      "exercise_id": "EX-AUTH-VOC-ACA-01",
+      "verification_status": "tutor_verified",
+      "answers": {
+        "1": "exacerbate",
+        "2": "disparity",
+        "3": "empirically"
+      },
+      "explanations": {
+        "1": "'exacerbate' means worsen an existing negative condition.",
+        "2": "'disparity in ... between A and B' expresses significant inequality.",
+        "3": "'test empirically' means verify via observation/experiment."
+      }
+    },
+    {
+      "exercise_id": "EX-AUTH-VOC-ACA-FORMAL-01",
+      "verification_status": "tutor_authored_reference",
+      "answers": {
+        "1": "attain",
+        "2": "bestowed on",
+        "3": "demolish",
+        "4": "adjoining",
+        "5": "undersigned",
+        "6": "aforementioned"
+      }
+    }
+  ]
+}
