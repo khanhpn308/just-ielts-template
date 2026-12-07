@@ -7,6 +7,7 @@
     "rules"
   ],
   "allowed_exact_files": [
+    "SETUP.md",
     "ROADMAP.md",
     "curriculum/language_functions.json",
     "curriculum/topics.json",
@@ -22,7 +23,7 @@
     "development-only directories (supabase, cloud-runtime, pilot, docs, sources, tutor)",
     "credentials, personal installation IDs, synthetic qualification histories"
   ],
-  "file_count": 155,
+  "file_count": 156,
   "files": [
     {
       "bytes": 3405,
@@ -35,9 +36,9 @@
       "sha256": "2425ae6505b0213644be8c6e53d11cd30a22e79eea03124c000db50f1623bcc6"
     },
     {
-      "bytes": 15552,
+      "bytes": 11429,
       "path": "README.md",
-      "sha256": "f0ebd6b3e587c066e98367a4d5f37b5da994a614d1781c1802b4c1a8117293ae"
+      "sha256": "f130aeeaa2cf0b7835eb29d31ea00b3a3f74463420ce2d5a685c622fde5e48b1"
     },
     {
       "bytes": 1448,
@@ -45,9 +46,14 @@
       "sha256": "7b3440a26e2e3e2ec02f29e6740d7d6334ce315782a3160dbe7ffc47ffdab78e"
     },
     {
-      "bytes": 3627,
+      "path": "SETUP.md",
+      "bytes": 7375,
+      "sha256": "16109b0e15c4239da094f9982141c29ac17d12c49f347c6f7a0ecc66d9edf074"
+    },
+    {
+      "bytes": 4243,
       "path": "agent-runtime/PROJECT.md",
-      "sha256": "e25f43a29e226af5bcdc06e15338cfe971d6ed0ff4d6f416e9b17de76630119f"
+      "sha256": "456dc1cc489c4356c9eee9cb251562b2b8ecaf34fe6072fdb09e14f72e62f119"
     },
     {
       "bytes": 659,
@@ -190,9 +196,9 @@
       "sha256": "6bedd9b0687e3f748356c1c24c10ca4dc611fe8c1d7d7aba0f96e10e11b91888"
     },
     {
-      "bytes": 12933,
+      "bytes": 12965,
       "path": "file_learning/release_template.py",
-      "sha256": "f64daee9328dbf503cd0f9f40ff1224021c3905d50a0cdb57e8447478f0d6adc"
+      "sha256": "ae2eb3ca608b856da11bbf1601432a78f5f557410f9bbad621ae38a5cd47dc10"
     },
     {
       "bytes": 607,
@@ -295,9 +301,9 @@
       "sha256": "fb925e25b344ab82a778c83be1de92e0ce33f230be4cc34cbd639f08105c4b61"
     },
     {
-      "bytes": 46242,
+      "bytes": 46661,
       "path": "file_learning/test_public_fork.py",
-      "sha256": "1cf6151dde5981dfeb45450a3b876a8fd039b5cee194a118da69332a76c7cb89"
+      "sha256": "82854c5dedb229f0715c8b86b11838140d18ad479be2d97480b0af50828c63e9"
     },
     {
       "bytes": 8158,
@@ -800,13 +806,13 @@
       "sha256": "541aab4e3689b7ef4d10d8c9543afdde384c8557f8fd95a544bf1140a4ef13cc"
     }
   ],
-  "generated_at": "2026-12-07T06:10:00Z",
+  "generated_at": "2026-12-07T10:53:09Z",
   "release_tag": "v1.0.1",
   "schema": "just-ielts-production-release-manifest-v1",
-  "source_development_commit": "826141cfcb9182e0a02666b82429f7b4df8440a6",
+  "source_development_commit": "3d2d562eebb9a84940dadaa6d8d213d5369228e2",
   "source_development_repository": "khanhpn308/just_ielts_learning",
   "template_repository": "khanhpn308/just-ielts-template",
   "template_repository_id": 1486112672,
-  "total_bytes": 807682,
-  "tree_digest": "fad24d1e8dbb4baa87c3e18ec092d638a89078d9a58b16c8bd9913c2b958a4bf"
+  "total_bytes": 812001,
+  "tree_digest": "b99a54816a2ae8ad27dd7ac5ebc7477141996f6d087ceb3d297fcd8f99cc6a58"
 }
