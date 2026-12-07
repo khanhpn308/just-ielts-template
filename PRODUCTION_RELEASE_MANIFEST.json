@@ -35,9 +35,9 @@
       "sha256": "2425ae6505b0213644be8c6e53d11cd30a22e79eea03124c000db50f1623bcc6"
     },
     {
-      "bytes": 15186,
+      "bytes": 15552,
       "path": "README.md",
-      "sha256": "b0604569f15c777c25f15b2d4136fdd13c5f928464e5f49b9653533751a9846e"
+      "sha256": "f0ebd6b3e587c066e98367a4d5f37b5da994a614d1781c1802b4c1a8117293ae"
     },
     {
       "bytes": 1448,
@@ -45,9 +45,9 @@
       "sha256": "7b3440a26e2e3e2ec02f29e6740d7d6334ce315782a3160dbe7ffc47ffdab78e"
     },
     {
-      "bytes": 2317,
+      "bytes": 3627,
       "path": "agent-runtime/PROJECT.md",
-      "sha256": "41be26aa8bdb588c79f2cc03767eba81beddb9848b140be8839e3fc33bb6aee7"
+      "sha256": "e25f43a29e226af5bcdc06e15338cfe971d6ed0ff4d6f416e9b17de76630119f"
     },
     {
       "bytes": 659,
@@ -65,14 +65,14 @@
       "sha256": "7e9d9ef668dbf6008e8a6dd8b7d35b7cf0f7fb4501a94a4887262ad2257284a9"
     },
     {
-      "bytes": 8592,
+      "bytes": 9975,
       "path": "agent-runtime/contracts/requests.md",
-      "sha256": "1391286cbd4250de285c816f803a2d35b724c6942ff15f3a7c634603c923c9a7"
+      "sha256": "f4f54de63d6d71a2d0791a1829b474949afafaf21e0726c052df129cba20747d"
     },
     {
-      "bytes": 5334,
+      "bytes": 5484,
       "path": "agent-runtime/contracts/session.md",
-      "sha256": "bffa8fbb9875abe13b9b2f83492f192aed15422d1548ad7e4713cdc312870d33"
+      "sha256": "d9ef2a55e616edb3fe4f941133a65dcbe9334e86a85854c72a34bea1f1ae4d99"
     },
     {
       "bytes": 6523,
@@ -80,19 +80,19 @@
       "sha256": "371cb929eac1a5cd95e194cd00e3c670aab301194b4c5a6eea58ef272492b183"
     },
     {
-      "bytes": 2799,
+      "bytes": 2814,
       "path": "agent-runtime/contracts/sync.md",
-      "sha256": "4ebd12a4906f13ff2f99d2b0431f316b4a9abf5df4b4fcaf970fa075a09cae13"
+      "sha256": "77e2b2093fb380ddf3e3caba2a8ea14bb9453809b6069ca6acdb1b3d34f98c08"
     },
     {
-      "bytes": 2445,
+      "bytes": 2819,
       "path": "agent-runtime/core.md",
-      "sha256": "722e71b707e9d8aa284874bbd57b228c774b9ca8ab3efee52a913eec4d3fadc7"
+      "sha256": "c018939484360a91790115f49d72e39e56c420f25eff65cccfc99fa3f48272fc"
     },
     {
-      "bytes": 9375,
+      "bytes": 9384,
       "path": "agent-runtime/router.json",
-      "sha256": "e0b18946daabd701772673d4df321f76b29f4b9f303f68912d3e7ac474fb8131"
+      "sha256": "151fb577f839df0e3a02ad4747c93b0a60b27d34240f2053e2a501fa4d4829cc"
     },
     {
       "bytes": 2674,
@@ -135,9 +135,9 @@
       "sha256": "b9a9fed7b7c4b52e8d26beeadd80889f331316cf76cd4c048ddbd77a3d25d75e"
     },
     {
-      "bytes": 30233,
+      "bytes": 31306,
       "path": "file_learning/github_worker.py",
-      "sha256": "8b1fc0bca572589fcba87e659824dbc87e9a9c29467e72a741d73ffa7998e02d"
+      "sha256": "526b803af3eea72ea8b55b82064332ecf3e49dbef0983f76f79c92dd867ff02c"
     },
     {
       "bytes": 1628,
@@ -150,9 +150,9 @@
       "sha256": "d20157fbfed804408eb2dddbdeb3877e4f161f9b33a8152beca6994db94cc01d"
     },
     {
-      "bytes": 18782,
+      "bytes": 18820,
       "path": "file_learning/install.py",
-      "sha256": "4245bc7b2f39d312f25843927669537af9c6352fa77334576e8f4e96e058ffb7"
+      "sha256": "6546c1c83a996db9ace8dd8869cbbbb44757a367cd0628a2de34b2bb90136992"
     },
     {
       "bytes": 3405,
@@ -295,9 +295,9 @@
       "sha256": "fb925e25b344ab82a778c83be1de92e0ce33f230be4cc34cbd639f08105c4b61"
     },
     {
-      "bytes": 43016,
+      "bytes": 46242,
       "path": "file_learning/test_public_fork.py",
-      "sha256": "18be0eae8f1a72dcce37dcc5797c44ee30408b85e528d040073f0f94d4019d08"
+      "sha256": "1cf6151dde5981dfeb45450a3b876a8fd039b5cee194a118da69332a76c7cb89"
     },
     {
       "bytes": 8158,
@@ -800,13 +800,13 @@
       "sha256": "541aab4e3689b7ef4d10d8c9543afdde384c8557f8fd95a544bf1140a4ef13cc"
     }
   ],
-  "generated_at": "2026-12-06T18:50:22Z",
-  "release_tag": "v1.0.0",
+  "generated_at": "2026-12-07T06:10:00Z",
+  "release_tag": "v1.0.1",
   "schema": "just-ielts-production-release-manifest-v1",
-  "source_development_commit": "fad5b658c53a165c3af3b8326d0d6c3b77490729",
+  "source_development_commit": "826141cfcb9182e0a02666b82429f7b4df8440a6",
   "source_development_repository": "khanhpn308/just_ielts_learning",
   "template_repository": "khanhpn308/just-ielts-template",
   "template_repository_id": 1486112672,
-  "total_bytes": 799738,
-  "tree_digest": "2f51a375664d3f89a6311bcc1ceaf516198869ba0f9ecf7ee1f80d1f4f879f02"
+  "total_bytes": 807682,
+  "tree_digest": "fad24d1e8dbb4baa87c3e18ec092d638a89078d9a58b16c8bd9913c2b958a4bf"
 }
